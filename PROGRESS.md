@@ -228,3 +228,11 @@ Validation: numerical/units assertions, source/snapshot binding, identical bundl
 Corrected the primary geometry and all dependent examples from a user-provided explanation of a teaching video. A mathematically valid finer-grid illustration had been given the wrong priority. The revised explanation distinguishes full parent regions from their subdivisions and includes an explicit paired schematic. Teacher-video details remain reported rather than independently observed. Original inputs, unrelated sections and the separate edition are preserved; matching private source/coverage/provenance updated.
 
 Independent arithmetic, exact unrelated-section preservation, standalone rebuild, four-width Edge layout/math/Review checks and real edited-text/formula export/offline reopening pass. Temporary test export removed. No shared runtime change; reusable visual guidance now explicitly distinguishes parent boundaries from nested subdivisions.
+
+## 2026-12-22: first-reading flow and AI-uploadable Markdown rules
+
+Made the problem-to-mechanism-to-interpretation reading path explicit across courses and both normal editions. Authors must repair disconnected prose and topic transitions, use tables/formulas as supporting structures and preserve a complete focused first reading without quotas or repetitive framework headings.
+
+Added a shared Markdown export guide covering exact edition/snapshot reconciliation, complete teaching fields and notes, teaching-first ordering, substantive figure descriptions, retained evidence-labelled context and companion refresh after content revisions. Linked the rules from operating guidance, schema, delivery checklist, weekly updates and the reusable new-course brief. Context-only metadata still contains no tutor-behavior instructions; no claim is made about external AI teaching quality. Documentation-only change; no renderer, source course material or generated reader changes.
+
+Validation: reviewed all eight changed guidance documents for consistency, checked all 16 relative Markdown links, verified the named snapshot/reconciliation helpers against source, and passed Git whitespace checks. Existing runtime tests were not rerun for documentation-only changes. Local project state remains ignored and private course files are excluded.

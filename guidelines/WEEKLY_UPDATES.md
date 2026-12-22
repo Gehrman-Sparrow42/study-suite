@@ -59,3 +59,9 @@ The generated filenames above must not exist. This example intentionally omits `
 ## Tutoring context across revisions
 
 If the course has `study_brief`, revise that field in the current source JSON before applying a weekly delta when exam scope, lecturer mapping or emphasis changes. Preserve valid section references and label newly uncertain claims. The updater carries this metadata forward; it does not infer changes from uploaded slides or browser edits. Verify the brief in the saved next edition.
+
+## Teaching flow and Markdown companions
+
+Author the new scope using the first-reading path in [CONTENT_GUIDELINES.md](CONTENT_GUIDELINES.md). Connect it to the retained prerequisites and explain why the next topic follows; keep unchanged prior content and notes intact. This does not authorize a wholesale rewrite of earlier sections during an ordinary weekly append.
+
+If the edition has a delivered Markdown companion, regenerate it from the reconciled next edition following [MARKDOWN_EXPORTS.md](MARKDOWN_EXPORTS.md). Preserve its complete teaching content, personal notes, descriptive context and figure meaning; verify section coverage and reading order. The updater writes JSON and HTML, so companion export and its checks are a separate delivery step.

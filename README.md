@@ -73,11 +73,15 @@ Give your assistant the repository path and this brief:
 
 > Use this Study Suite repository and the course materials in [COURSE FOLDER]. Read AGENTS.md and the content, visual, schema, and authoring guidelines. Normally produce two separately authored English editions: focused_learning for complete, manageable first reading, and balanced_high_yield as the detailed reference. Let depth follow course density and my requested exam scope, without word quotas. Preserve source terminology, important conditions, formulas, figures, and worked reasoning. Use short semantic explanations, comparisons, and process chains where they improve understanding. State each worked problem, givens, units, and required output before solving it; keep essential information visible in Review. Preserve existing editions and personal edits. Build and validate the readers, verify desktop/mobile layout and Learn/Review, and test actual edit/export/reopen. Deliver the HTML files and rebuildable source bundles, with source gaps stated clearly. Check factual accuracy against supplied sources yourself; do not launch a scientific-review subagent unless I explicitly request one.
 
+> Build a connected first-reading path from a concrete course problem through its mechanism, an informative example and interpretation, with transitions between major topics. Introduce terms as needed; tables and formulas support the explanation. If I request Markdown, follow guidelines/MARKDOWN_EXPORTS.md and export each requested edition's full reconciled teaching content and notes, with substantive figure descriptions and descriptive course context. Refresh an existing Markdown companion after content revisions.
+
 Current instructions can change the normal two-edition workflow. For example, an elective can have one scoped reader: explain the teacher's material normally, focus peer presentations on their supplied questions and nearby reasoning, and mark missing question sets pending. Do not invent an expanded exam syllabus or assume embedded discussion prompts are official exam questions.
 
 The two usual editions have separate content, stable course IDs, configuration, coverage maps, and dated filenames. Each has its own Learn/Review modes. The builder does not shorten a detailed edition automatically. Core/cram is optional.
 
 See the [authoring checklist](guidelines/AUTHORING_CHECKLIST.md), [content guidelines](guidelines/CONTENT_GUIDELINES.md), [visual guidelines](guidelines/VISUAL_GUIDELINES.md), and [content schema](guidelines/CONTENT_SCHEMA.md).
+
+For text uploads to another AI, use the [Markdown export guide](guidelines/MARKDOWN_EXPORTS.md). Markdown conversion is an authoring/export step; the shared builder currently produces HTML. A checked export preserves the explanation and context, but does not guarantee how a receiving AI will teach it.
 
 ## Configure and build a course
 

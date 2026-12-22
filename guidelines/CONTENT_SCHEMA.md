@@ -110,6 +110,8 @@ Figure example:
 
 `origin` is `slide`, `custom` or `web`. Web figures additionally require an HTTPS `source_url` and a `license` string. The author must verify rights; a metadata string does not establish permission. All assets are embedded locally; no hotlinks.
 
+Write informative `alt` text describing the figure's important relationship or pattern, rather than repeating its title. Keep the caption's teaching point and source credit accurate. AI-uploadable text also needs the relevant axes, units, labels, values and interpretation; follow [MARKDOWN_EXPORTS.md](MARKDOWN_EXPORTS.md) for a substantive standalone description when the existing fields are insufficient. Do not invent unreadable visual details. This is an authoring requirement, not a schema change or automatic visual extraction.
+
 ## Authoring constraints
 
 The schema is deliberately narrow. It does not accept arbitrary executable HTML, custom widget code, question banks or review quizzes. For additional teaching patterns, first express the material through the existing components. Extend the reusable renderer only when the learning benefit justifies new maintenance and tests.

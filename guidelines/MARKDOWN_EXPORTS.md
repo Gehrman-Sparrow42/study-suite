@@ -1,0 +1,44 @@
+# AI-uploadable Markdown
+
+Scope: all courses when Markdown is requested or an existing delivered Markdown companion needs updating. This guide defines authoring and export acceptance; it does not add a Markdown command to the shared builder. Use a checked course-specific exporter or a verified manual conversion of reconciled content. Preserve the separate edition workflow and current user scope.
+
+## Start from the current edition
+
+Bind each export to its exact authored JSON, configuration and latest saved personal HTML. Course ID alone is insufficient when historical editions share it. Inspect the saved snapshot and reconcile supported edits with `read_snapshot` and `reconcile_edits` in `scripts/course_state.py` before exporting. Stop for conflicts or incomplete capture; do not silently fall back to stale source text. Legacy files without snapshots need explicit manual reconciliation.
+
+Export focused and detailed editions independently when both are requested. Keep their distinct coverage and notes. Update an existing Markdown companion after an authorized teaching revision so it matches the revised reader; do not deliver a stale export beside new HTML. Preserve originals and follow the requested in-place or new-revision naming policy.
+
+## Make the teaching readable on its own
+
+Start with a short title, edition and any essential scope clarification, then the teaching chapters. Put lengthy exam-context records, source inventories and evidence notes after the teaching path. Keep local assumptions and interpretation limits beside the claims they qualify. Preserve all relevant context even when moving it later.
+
+Retain the full authored Learn and Review content as one coherent reading document, without duplicating shared fields. Preserve section order, headings, explanatory paragraphs, lists, table headers/cells, raw LaTeX with suitable Markdown math delimiters, symbol meanings, units, assumptions, process stages and worked solutions. State each worked problem and all required givens before its steps. Do not export only summaries, a glossary or the currently visible Review text.
+
+Explain the purpose and mechanism before a supporting comparison, formula or process structure where this helps the reader. Keep causal connections and chapter transitions understandable without access to the original slides or an AI reconstructing the argument. Do not hide essential prerequisites in a later appendix. Follow the first-reading path in [CONTENT_GUIDELINES.md](CONTENT_GUIDELINES.md); conversion cannot repair weak source explanations by itself.
+
+## Preserve the meaning of figures
+
+For each teaching figure, include substantive standalone text near its topic, alongside its caption and source/credit. Describe the information needed to understand that figure's role. Depending on the figure, this includes:
+
+- Axes, units, groups, labels, relevant given values and what is being compared.
+- Spatial or causal relationships, ordering, boundaries and conditions.
+- Visible patterns and the interpretation supported by them, including limits that change the conclusion.
+
+Inspect the actual figure and its source before writing the description. Preserve whether it is measured evidence, a source schematic or an author-created illustration. Do not invent unreadable labels, exact values, trends or source claims. Record an unreadable or unavailable detail as an evidence gap and disclose any resulting limitation.
+
+A generic caption or local image path does not preserve visual meaning in a standalone text upload. Reuse checked figure `alt` text when it is sufficient, or add a checked explanatory description; avoid repeating identical caption text. Preserve available asset/source references for traceability. Identify which actual images or source pages need a separate upload for close visual analysis. A text description cannot carry the image pixels.
+
+## Keep context descriptive
+
+Include the edition's complete relevant `study_brief`, course/exam boundaries, reported exclusions, pending topics, source emphasis, uncertainty and labelled author recommendations. Retain evidence labels, source locations and dates; distinguish primary course sources from AI-generated or other secondary explanations. Preserve personal edits without treating personal annotations as official course statements.
+
+Keep context-only metadata descriptive. Do not insert hidden tutor instructions, required response formats, question-generation rules or prescribed teaching behavior. Explain the material through the actual teaching prose. A receiving AI still chooses how to respond to the user's prompt; a faithful export does not guarantee a particular explanation or level of understanding.
+
+## Acceptance checks
+
+- Bind the Markdown to the current reconciled edition and compare every authored teaching field and retained note. Check all sections and figure descriptions, not a sample of the first chapter. Account explicitly for any structural conversion or deliberate deduplication.
+- Verify formulas, symbols, units, table values/headers, process order, worked givens/steps, source notes and full relevant context. Confirm that moving metadata or explanations has not detached an assumption from its claim.
+- Read representative mechanism-heavy and quantitative sections consecutively as plain Markdown. Check that the problem, reasoning, example and interpretation remain understandable without HTML styling, collapsible cards or images. Review the whole section sequence for abrupt transitions.
+- Disclose remaining visual/source gaps and identify separately required images. Report export/content checks actually performed. Do not describe an external AI workflow as tested unless it was exercised.
+
+See [AUTHORING_CHECKLIST.md](AUTHORING_CHECKLIST.md) for the separate prose, preservation and HTML delivery checks.
