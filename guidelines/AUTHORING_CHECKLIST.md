@@ -27,6 +27,7 @@ For a batch refresh, inventory every delivered edition and bind it to its exact 
 
 ## Formula keys
 
+- Compare primary formulas and notation with the actual slides, including prerequisite refreshers: symbols, case, subscripts, abbreviations and formula form must remain recognizable without translation. Audit surrounding prose, table cells and worked steps too. Retain chapter-local symbol meanings; flag source errors and distinguish added derivations instead of silently standardizing the source.
 - Explain domain-specific quantities, units, sign conventions, timing and validity conditions near the formula.
 - Prefer a compact two-column key. Define repeated symbols once per related formula family; state when their meaning changes elsewhere.
 - Distinguish genuine ambiguities: scaling exponent versus period count; cost index versus interest rate; current versus intensity; fixed versus total capital.
