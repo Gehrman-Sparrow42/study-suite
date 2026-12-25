@@ -94,11 +94,11 @@ Current task instructions override course config and defaults. Time remaining is
 
 ### Default delivery: one reader; detailed reference only on request
 
-Author and deliver one `focused_learning` HTML by default. Create a separate
+Author and deliver one `focused_learning` HTML, with its matching Markdown file, by default. Create a separate
 Detailed Reference / `balanced_high_yield` edition only when the user explicitly
 requests that edition for the current task. A request for a full or complete
 version refers to topic coverage; it does not authorize an automatic second
-file. The single reader still needs the complete requested topic scope and enough
+edition. The single reader still needs the complete requested topic scope and enough
 explanation to learn it. A core/cram edition is optional too.
 
 Do not impose word targets, maximum lengths or fixed reduction percentages. A
@@ -141,4 +141,4 @@ Describe the lecture’s intended level and give clearly labelled opinions about
 
 The builder keeps this context out of the visible reading interface. Check that its plain-text hidden aside and structured snapshot survive actual export/reopen. On later updates refresh the brief in source JSON before applying the delta; the updater preserves it, but does not infer new scope or update lecturer assignments. The user has confirmed extraction in their web ChatGPT workflow.
 
-For requested AI-uploadable Markdown, follow [MARKDOWN_EXPORTS.md](MARKDOWN_EXPORTS.md). Export the full reconciled teaching path and meaningful figure descriptions; keep descriptive course context separate from instructions to a tutor. Export fidelity and explanation quality require separate checks.
+Deliver an AI-uploadable Markdown file beside every HTML reader by default, following [MARKDOWN_EXPORTS.md](MARKDOWN_EXPORTS.md). Export the full reconciled teaching path and meaningful figure descriptions; keep descriptive course context separate from instructions to a tutor. Export fidelity and explanation quality require separate checks.

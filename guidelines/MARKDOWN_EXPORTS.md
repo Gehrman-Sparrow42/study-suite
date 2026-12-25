@@ -1,12 +1,12 @@
 # AI-uploadable Markdown
 
-Scope: all courses when Markdown is requested or an existing delivered Markdown companion needs updating. This guide defines authoring and export acceptance; it does not add a Markdown command to the shared builder. Use a checked course-specific exporter or a verified manual conversion of reconciled content. Preserve the separate edition workflow and current user scope.
+Scope: all courses. Every delivered HTML reader gets a matching Markdown file with the same base name in the same folder, without a separate request; skip it only when the user says so. This default covers the delivered editions only and does not create a Detailed Reference. This guide defines authoring and export acceptance; it does not add a Markdown command to the shared builder. Use a checked course-specific exporter or a verified manual conversion of reconciled content. Preserve the separate edition workflow and current user scope.
 
 ## Start from the current edition
 
 Bind each export to its exact authored JSON, configuration and latest saved personal HTML. Course ID alone is insufficient when historical editions share it. Inspect the saved snapshot and reconcile supported edits with `read_snapshot` and `reconcile_edits` in `scripts/course_state.py` before exporting. Stop for conflicts or incomplete capture; do not silently fall back to stale source text. Legacy files without snapshots need explicit manual reconciliation.
 
-Export focused and detailed editions independently when both are requested. Keep their distinct coverage and notes. Update an existing Markdown companion after an authorized teaching revision so it matches the revised reader; do not deliver a stale export beside new HTML. Preserve originals and follow the requested in-place or new-revision naming policy.
+Export focused and detailed editions independently when both are delivered. Keep their distinct coverage and notes. Update the Markdown companion after an authorized teaching revision so it matches the revised reader, and create it if an older reader has none; do not deliver a stale export beside new HTML. Preserve originals and follow the requested in-place or new-revision naming policy.
 
 ## Make the teaching readable on its own
 
