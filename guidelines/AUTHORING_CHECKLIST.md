@@ -47,7 +47,7 @@ For a batch refresh, inventory every delivered edition and bind it to its exact 
 
 - Include and verify `study_brief`: course level, source/lecturer mapping, exam boundaries, emphasis with evidence labels, omissions/pending topics, uncertainty, course depth and labelled opinions about study priorities. The brief must contain no directives about how the receiving AI should teach, generate questions, structure responses or behave. Distinguish reported facts, inferences and author recommendations. Refresh it when scope changes, preserve it through exports/updates, and never put credentials or contact details in hidden metadata.
 
-- Unless current instructions request a different scope, deliver both focused_learning and balanced_high_yield editions. Focused Learn is the complete first-reading path; detailed is the reference. Use the same inventory but separate authored JSON/config, coverage decisions, stable course IDs and HTML filenames. Do not derive depth by a word limit or a label-only config change.
+- Deliver one focused_learning reader by default. Create a separate Detailed Reference / balanced_high_yield edition only on an explicit user request for the current task; full topic coverage does not imply a second file. For requested additional editions use the same inventory but separate authored JSON/config, coverage decisions, stable course IDs and HTML filenames. Do not derive depth by a word limit or a label-only config change. Preserve existing unrequested editions.
 
 - Inventory the supplied material and retain a coverage/omission record. Preserve original source files and existing HTML editions.
 - Inspect the latest saved HTML snapshot before revising. Reconcile personal notes; stop for conflicting edits rather than replacing them.

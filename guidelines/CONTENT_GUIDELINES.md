@@ -92,12 +92,14 @@ Bullet formatting does not make an explanation a takeaway. If an expanded explan
 
 Current task instructions override course config and defaults. Time remaining is a prioritization hint, not a word/token/page quota. Length scales with information density. The author applies these policies; the builder does not summarize or automatically cut content.
 
-### Default delivery: focused learning plus detailed reference
+### Default delivery: one reader; detailed reference only on request
 
-Unless the user asks for another scope, author both `focused_learning` and
-`balanced_high_yield` from one source inventory and deliver them together as
-separate HTML files. Recommend the focused edition for first reading and the
-detailed edition for lookup or deeper study. A core/cram edition is optional.
+Author and deliver one `focused_learning` HTML by default. Create a separate
+Detailed Reference / `balanced_high_yield` edition only when the user explicitly
+requests that edition for the current task. A request for a full or complete
+version refers to topic coverage; it does not authorize an automatic second
+file. The single reader still needs the complete requested topic scope and enough
+explanation to learn it. A core/cram edition is optional too.
 
 Do not impose word targets, maximum lengths or fixed reduction percentages. A
 2,000–3,000-word focused reader can fit one introductory lecture set, but that is
@@ -106,13 +108,14 @@ and prerequisites may need more space; simpler material may need less. Instructo
 emphasis guides selection but does not prove the complete exam scope. Do not
 reduce the course to a cheat sheet or omit essential conditions to hit a number.
 
-Reuse checked facts and source processing; select and author each edition's
-content deliberately. Merely changing `depth` on identical JSON does not create a
-shorter edition. Keep a coverage map for each, recording which details remain only
-in the reference. Each edition gets a distinct stable course ID, independent
-source JSON/config, dated filename and edit snapshot. Browser edits are not
-automatically synchronized between editions. For later updates reconcile each
-edition's latest saved HTML separately, following WEEKLY_UPDATES.md.
+If multiple editions are explicitly requested, reuse checked facts and source
+processing while selecting and authoring each edition deliberately. Merely
+changing `depth` on identical JSON does not create a shorter edition. Keep a
+coverage map for each, recording differences. Each edition gets a distinct stable
+course ID, independent source JSON/config, dated filename and edit snapshot.
+Browser edits are not automatically synchronized between editions. For later
+updates reconcile each requested edition's latest saved HTML separately,
+following WEEKLY_UPDATES.md. Preserve existing unrequested editions.
 
 ## Accuracy and uncertainty
 

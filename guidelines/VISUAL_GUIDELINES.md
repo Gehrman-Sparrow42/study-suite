@@ -38,6 +38,7 @@ a 75ch maximum measure; figures, formulas and tables retain their useful width.
 - Figures have informative captions, alt text and a tap-to-enlarge modal with zoom/pan.
 - Keep supporting figures compact and left-aligned rather than filling a wide empty panel. Put a useful diagram before the comparison it explains; group related information in reading order without duplicate captions. A methods table should compare methods, while hazards belong in a short associated list rather than an unrelated extra column.
 - Deliver actual rendered screenshots after presentation changes so the user can assess the result immediately. Update these guides with reusable presentation improvements. Visual inspection complements behavior checks; an image alone does not verify editing or saving.
+- Keep opening scope notes short and put the longer source/attribution record in source notes or the authoring bundle. Inspect all four edges of selected source crops: preserve a whole title or remove it completely, rather than leaving clipped heading or caption fragments above a correctly preserved diagram.
 
 Do not add decorative charts, stock photography, giant hero banners, unrelated animation, card quotas or dashboard widgets. Keep headings and controls familiar. Test dense and short sections at desktop and phone widths.
 
