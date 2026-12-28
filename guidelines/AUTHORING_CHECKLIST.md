@@ -12,7 +12,8 @@ For a batch refresh, inventory every delivered edition and bind it to its exact 
 - Use bullets for parallel information and selective bold terms/lead-ins; keep connected reasoning in prose. Verify real list and emphasis rendering, not literal markup, and preserve it through saved edits and recovery.
 - State facts directly. Remove routine instructor/lecture narration; retain attribution only where it resolves a source-specific convention, ambiguity, disagreement or exam instruction. Source notes carry normal provenance.
 
-- Retain the major concepts, source terminology, essential mechanisms and useful worked calculations. Reduce repetition and peripheral detail before removing teaching substance.
+- **High-yield check first.** Does the coverage map give every topic a tier (teach, one line, leave out)? Is the measured teaching text within about 5,000 words? Does the opening block say what to study first and why? If the section list matches an older long edition, select again.
+- Retain the first-tier concepts, source terminology, essential mechanisms and useful worked calculations. Reduce repetition and peripheral detail before removing teaching substance.
 - Do a repetition pass across summaries, bodies, tables and takeaways: merge repeated explanations and general caveats unless they serve a distinct learning purpose. Put document-wide limits in one concise location; retain the conditions that change a local claim's meaning, including in Review.
 - Do an answer-coherence pass on major examinable topics and supplied historical prompts: can the student build a connected answer with the relevant definition, mechanism/reasoning, example or comparison, and justified conclusion? Repair missing causal links and method-choice explanations. Do not substitute a list of keywords, a rigid universal answer template or unsupported exam predictions.
 - Do a first-reading pass across the major sections in Learn: is the motivating problem clear, are terms introduced through understandable mechanisms, and do examples/results explain why the next topic follows? Repair the prose and ordering across the relevant scope; a new introduction above unchanged term lists is insufficient. Check both editions. Tables/formula keys support the explanation, and repeated framework headings or filler recaps do not replace it.
@@ -23,7 +24,7 @@ For a batch refresh, inventory every delivered edition and bind it to its exact 
 - Prefer compact bullets for parallel facts, distinctions and cautions; numbered steps for mechanisms and worked methods. Avoid creating another card merely to repeat its parent's summary.
 - Each sentence should add a definition, mechanism, implication, condition, distinction or necessary source qualification. Cut instructions such as “read these points with the explanation above.”
 - Read every worked example without its solution or neighboring cards: can the student identify the scenario, all supplied data/units, the requested result(s) and essential assumptions? State the problem before calculations; an answer-only summary fails this check. Check every example, including added illustrations and continuations of multi-part tasks.
-- A shorter revision is not a fixed percentage target. Report measured word changes only when useful; do not claim measured study-time savings from a word count.
+- Report the measured word count of the reader. Do not claim measured study-time savings from it.
 
 ## Formula keys
 
@@ -47,7 +48,7 @@ For a batch refresh, inventory every delivered edition and bind it to its exact 
 
 - Include and verify `study_brief`: course level, source/lecturer mapping, exam boundaries, emphasis with evidence labels, omissions/pending topics, uncertainty, course depth and labelled opinions about study priorities. The brief must contain no directives about how the receiving AI should teach, generate questions, structure responses or behave. Distinguish reported facts, inferences and author recommendations. Refresh it when scope changes, preserve it through exports/updates, and never put credentials or contact details in hidden metadata.
 
-- Deliver one focused_learning reader by default. Create a separate Detailed Reference / balanced_high_yield edition only on an explicit user request for the current task; full topic coverage does not imply a second edition. For requested additional editions use the same inventory but separate authored JSON/config, coverage decisions, stable course IDs and HTML filenames. Do not derive depth by a word limit or a label-only config change. Preserve existing unrequested editions.
+- Deliver one focused_learning reader by default. Create a separate Detailed Reference / balanced_high_yield edition only on an explicit user request for the current task; full topic coverage does not imply a second edition. For requested additional editions use the same inventory but separate authored JSON/config, coverage decisions, stable course IDs and HTML filenames. Reach the word budget by selecting topics; a label-only config change does not create another depth. Preserve existing unrequested editions.
 
 - Inventory the supplied material and retain a coverage/omission record. Preserve original source files and existing HTML editions.
 - Inspect the latest saved HTML snapshot before revising. Reconcile personal notes; stop for conflicting edits rather than replacing them.

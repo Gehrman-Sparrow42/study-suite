@@ -240,3 +240,11 @@ Validation: reviewed all eight changed guidance documents for consistency, check
 ## 2026-12-23: preserve lecture notation in exam readers
 
 Made original lecture notation explicit in operating rules, content guidance and formula checks: preserve formula forms, symbols, case, subscripts and abbreviations across equations, explanatory text, worked solutions, prerequisite refreshers and Markdown. Explain local letter reuse, qualify source errors and label additional derivations. Equivalent standard notation is not a substitute for the course's exam-facing form. Documentation-only change; checked rule consistency and Git whitespace. No private course files or renderer changes published.
+
+## 2026-12-28: high yield comes first
+
+Readers had grown far beyond the original aim of learning the most important ideas with little study. The guides now sort topics into teach, one line and leave out, set a budget of about 5,000 teaching words, and ask for an opening block that shows what to study first and why. Longer existing editions stay as look-up references.
+
+Added `scripts/export_markdown.py`, which writes the matching Markdown from the source JSON and the saved HTML, adds the question-box note for the receiving AI, and reports the measured teaching words against the budget.
+
+Validation: 40 unit tests pass, including three new exporter tests. Four private course readers were built, exported and checked in the browser with the new rule.

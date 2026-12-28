@@ -1,6 +1,26 @@
 # Content authoring guidelines
 
-The HTML is the student's primary learning material: a condensed, teachable textbook. Optimize learning value per hour through topic selection and deduplication, not cryptic prose. Everything, including captions, source notes and UI, must be English.
+The HTML exists so a student can learn the most important material with the least study time. It is a high-yield reader, not a condensed textbook. Optimize learning value per hour through topic selection and deduplication, not cryptic prose. Everything, including captions, source notes and UI, must be English.
+
+## High yield comes first
+
+This section wins over any later instruction that would make a reader longer.
+
+**Budget.** The default reader has at most about 5,000 teaching words for a whole course, and usually 4,000 to 5,000. Small or question-defined scopes should be shorter. Count everything visible in Learn: intros, summaries, bodies, steps, table cells, formula keys and captions. Exam context, source notes and image `alt` text do not count. Measure with `scripts/export_markdown.py`, which prints the count. Exceed the budget only when the user asks for more or a required calculation cannot be taught inside it, and record the reason in the coverage map.
+
+**Rank before writing.** Put every topic from the source inventory in one tier:
+
+1. **Teach:** confirmed or past exam questions, explicit lecturer emphasis, ideas repeated across lectures, and calculations the slides work through. Give these the mechanism, one example and the common mistake. They get most of the words.
+2. **One line:** supporting facts and secondary topics that could still be asked. Give one sentence or one table row.
+3. **Leave out:** catalogues, history, implementation detail, repeated examples and corrections that would not change an answer. List them in the coverage map with the place where they can be found.
+
+If the lecturer says that everything is included, no major topic may disappear silently: move the weaker ones to one line. Rank by evidence and never present the ranking as a prediction of the exam.
+
+**Cut topics, not only sentences.** A shorter edition with the same section list as the long one has not been selected. Merge or drop sections first. State each fact once: a table replaces its prose version, and a figure caption adds only what the text does not say. Keep a source correction to one sentence beside its claim, and only where the printed version would cost marks.
+
+**Show the priority.** Open with a short block naming what to study first when time is short, with the evidence for that order.
+
+Existing longer editions stay as look-up references. Do not delete or overwrite them when making the high-yield reader.
 
 Assume basic algebra, arithmetic, logarithms and standard unit notation. Formula keys should define course-specific variables, units, sign conventions and model assumptions; do not explain fraction bars, multiplication, equality, negative logarithms or familiar prefixes. Use simple English and compact bullets without repeating the same point in a summary, table and explanation. Keep mechanisms and useful distinctions; remove instructional filler and obvious steps. Easier language should reduce study effort rather than expand the course into a beginner mathematics tutorial.
 
@@ -16,7 +36,7 @@ When the user defines mixed exam scope, preserve that boundary explicitly: teach
 2. Build `COVERAGE.md`: major topic, source locations, evidence of emphasis, prerequisites, destination section ID, inclusion/omission rationale and unresolved ambiguity. Reconcile this map with all sources before final delivery. `included_section_ids` checks the planned section list against rendered sections, not against unprocessed PDFs.
 3. Work in batches when necessary. Save completed sections as structured drafts; maintain a progress log and merge into one `course.json` when ready. Do not split the final course by week merely to fit a model window.
 4. Sequence for understanding: establish the course problem, introduce vocabulary as needed to explain its mechanism, then develop implications, comparisons and application. Keep connections across lectures. Preserve source terminology so the instructor's wording remains recognizable.
-5. Before building, reconcile every major topic against the source inventory. Keep nearly all major examinable concepts, including prerequisites. Record important exclusions and unreadable inputs.
+5. Before building, reconcile every major topic against the source inventory and its tier. Include a prerequisite only when a taught topic needs it. Record exclusions and unreadable inputs.
 
 ## Teaching and selection
 
@@ -38,7 +58,7 @@ For example, a quantitative topic can begin with two measurements that cannot be
 
 Tables, term lists, formula keys and process chains support this path. Introduce what a comparison resolves before asking the reader to scan its table, and explain a causal link in prose when a chain of labels leaves it unstated. Avoid opening with an unexplained catalogue or requiring the learner to reconstruct the teaching argument from cards. Keep visual groups and compact parallel facts where useful; coherent teaching does not require making every block a long paragraph.
 
-Read the major sections consecutively in Learn, without relying on slide access or a tutor to supply missing links. Repair missing prerequisites, abrupt changes of level and unexplained method choices in the actual prose and ordering. A generic opening paragraph attached to unchanged disconnected lists does not pass. Both editions need this path: focused learning removes secondary detail while keeping the reasoning; the reference expands it. Preserve source coverage, mathematical meaning, essential conditions, stable IDs and personal notes. Cut repetitive introductions and recaps instead of imposing a length target.
+Read the major sections consecutively in Learn, without relying on slide access or a tutor to supply missing links. Repair missing prerequisites, abrupt changes of level and unexplained method choices in the actual prose and ordering. A generic opening paragraph attached to unchanged disconnected lists does not pass. Both editions need this path: focused learning removes secondary detail while keeping the reasoning; the reference expands it. Preserve mathematical meaning, essential conditions, stable IDs and personal notes. Cut repetitive introductions and recaps, and stay inside the high-yield budget.
 
 Use short semantic bullets for parallel properties, advantages, limitations,
 alternatives and criteria. Highlight a few meaningful terms or short lead-ins with
@@ -86,11 +106,11 @@ Bullet formatting does not make an explanation a takeaway. If an expanded explan
 ## Depth presets and precedence
 
 - `cram`: trim secondary material aggressively, preserve central mechanisms and difficult foundations.
-- `focused_learning`: the normal first-reading edition, between core/cram and the detailed reference. Cover the major ideas with enough explanation to understand what happens, why, and under which important conditions. Retain essential terms, meaningful comparisons and a worked method when the course requires it. Remove secondary component/method catalogues, specialist subtypes, tangential examples and repeated explanations. It must read coherently from beginning to end in Learn; Review is a refresher, not a way to escape an oversized Learn edition.
+- `focused_learning`: the default high-yield reader, within the budget above. Teach the first-tier ideas with enough explanation to understand what happens, why, and under which important conditions; reduce the second tier to one line each. Retain essential terms, meaningful comparisons and a worked method when the course requires it. Remove secondary component/method catalogues, specialist subtypes, tangential examples and repeated explanations. It must read coherently from beginning to end in Learn; Review is a refresher, not a way to escape an oversized Learn edition.
 - `balanced_high_yield`: nearly complete major-topic coverage, useful explanations, aggressive removal of redundancy and minor detail.
 - `thorough`: add secondary concepts and examples; remain selective and structured.
 
-Current task instructions override course config and defaults. Time remaining is a prioritization hint, not a word/token/page quota. Length scales with information density. The author applies these policies; the builder does not summarize or automatically cut content.
+Current task instructions override course config and defaults. Time remaining can lower the word budget; dense material does not raise it automatically. The author applies these policies; the builder does not summarize or automatically cut content.
 
 ### Default delivery: one reader; detailed reference only on request
 
@@ -98,15 +118,13 @@ Author and deliver one `focused_learning` HTML, with its matching Markdown file,
 Detailed Reference / `balanced_high_yield` edition only when the user explicitly
 requests that edition for the current task. A request for a full or complete
 version refers to topic coverage; it does not authorize an automatic second
-edition. The single reader still needs the complete requested topic scope and enough
-explanation to learn it. A core/cram edition is optional too.
+edition or a longer reader. Every major topic in scope appears at its tier's depth.
+A core/cram edition is optional too.
 
-Do not impose word targets, maximum lengths or fixed reduction percentages. A
-2,000–3,000-word focused reader can fit one introductory lecture set, but that is
-only an illustration, not a preset rule. Dense mechanisms, required calculations
-and prerequisites may need more space; simpler material may need less. Instructor
-emphasis guides selection but does not prove the complete exam scope. Do not
-reduce the course to a cheat sheet or omit essential conditions to hit a number.
+Meet the budget by selecting topics, never by removing the conditions or reasoning a
+taught topic needs. If the draft is too long, move a topic down one tier instead of
+compressing every sentence. If a topic no longer makes sense when read alone, restore
+its reasoning and cut something else.
 
 If multiple editions are explicitly requested, reuse checked facts and source
 processing while selecting and authoring each edition deliberately. Merely

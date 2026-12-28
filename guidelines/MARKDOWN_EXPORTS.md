@@ -1,6 +1,6 @@
 # AI-uploadable Markdown
 
-Scope: all courses. Every delivered HTML reader gets a matching Markdown file with the same base name in the same folder, without a separate request; skip it only when the user says so. This default covers the delivered editions only and does not create a Detailed Reference. This guide defines authoring and export acceptance; it does not add a Markdown command to the shared builder. Use a checked course-specific exporter or a verified manual conversion of reconciled content. Preserve the separate edition workflow and current user scope.
+Scope: all courses. Every delivered HTML reader gets a matching Markdown file with the same base name in the same folder, without a separate request; skip it only when the user says so. This default covers the delivered editions only and does not create a Detailed Reference. Export new readers with `scripts/export_markdown.py COURSE.json READER.html`; it reads the saved HTML, adds the question-box note and prints the teaching word count. Older courses keep their own exporters. Figure descriptions come from each block's `alt`, so write it as a full standalone description. Preserve the separate edition workflow and current user scope.
 
 ## Start from the current edition
 
